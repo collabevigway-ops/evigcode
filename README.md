@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/logo.png" width="144" height="144" alt="Terax" />
-  <h1>Terax</h1>
+  <h1>EVIGCODE</h1>
 
   <p><strong>Lightweight Terminal-first AI-native dev workspace.</strong></p>
 
