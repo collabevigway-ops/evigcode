@@ -6,12 +6,12 @@ import { gruvbox } from "./gruvbox";
 import { nord } from "./nord";
 import { rosePine } from "./rose-pine";
 import { sage } from "./sage";
-import { teraxDefault } from "./terax-default";
+import { evigcodeDefault } from "./evigcode-default";
 import { tide } from "./tide";
 import { tokyoNight } from "./tokyo-night";
 
 const BUILTIN: Theme[] = [
-  teraxDefault,
+  evigcodeDefault,
   claude,
   tokyoNight,
   nord,
