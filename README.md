@@ -1,6 +1,11 @@
 <div align="center">
+<<<<<<< HEAD
   <img src="public/logo.png" width="144" height="144" alt="Evigcode" />
   <h1>Evigcode</h1>
+=======
+  <img src="public/logo.png" width="144" height="144" alt="Terax" />
+  <h1>EVIGCODE</h1>
+>>>>>>> eb4553b6195bfe081a659358e3d7e3456afd7f11
 
   <p><strong>Lightweight Terminal-first AI-native dev workspace.</strong></p>
 
