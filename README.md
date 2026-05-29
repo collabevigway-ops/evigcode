@@ -88,6 +88,7 @@ Evigcode is a lightweight open-source terminal (ADE) built on Tauri 2 + Rust and
 - **Custom agents** with their own system prompt and tool subset
 - **Plan mode** for multi-step work, generates and confirms before doing
 
+<<<<<<< HEAD
 ## Install
 
 Latest installers are on the [Releases](https://github.com/crynta/evigcode/releases/latest) page. Evigcode auto-updates from there.
@@ -102,6 +103,8 @@ Latest installers are on the [Releases](https://github.com/crynta/evigcode/relea
 
 - **Arch / AUR:** `yay -S evigcode-bin` (or `paru`, etc.). Tracks the latest release.
 - **AppImage:** needs FUSE. Without it: `./Evigcode_*.AppImage --appimage-extract-and-run`. On Wayland with rendering glitches, try `WEBKIT_DISABLE_DMABUF_RENDERER=1`. Otherwise the `.deb` / `.rpm` packages link against the system GTK stack and tend to be smoother.
+=======
+>>>>>>> 23b5882854ce8c8409c2b0e5a31d8b50b312f72e
 
 ## Configure AI
 
